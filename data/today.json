@@ -1,13 +1,13 @@
 {
   "date": "2026-12-02",
-  "final": false,
-  "candidates_count": 1,
+  "final": true,
+  "candidates_count": 2,
   "selected_source_ts": {
     "e_rate": "2026-12-01T18:42:04.126639+00:00",
     "tt_counter": "2026-12-01T18:42:04.126639+00:00",
     "bank_notes": "2026-12-01T18:42:04.126639+00:00"
   },
-  "generated_ts_utc": "2026-12-01T18:42:04.230513+00:00",
+  "generated_ts_utc": "2026-12-02T00:43:41.160905+00:00",
   "e_rate_buying_rate": 18285,
   "e_rate_buying_rate_buffered": 18700,
   "e_rate_selling_rate": 18395,
