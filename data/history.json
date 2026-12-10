@@ -8839,5 +8839,26 @@
     "bank_notes_selling_rate": 18460,
     "bank_notes_selling_rate_buffered": 18900,
     "note": "finalized from 2 candidates"
+  },
+  {
+    "date": "2026-12-10",
+    "source_ts": {
+      "e_rate": "2026-12-10T16:24:12.095301+00:00",
+      "tt_counter": "2026-12-09T19:42:04.836510+00:00",
+      "bank_notes": "2026-12-10T16:24:12.095301+00:00"
+    },
+    "e_rate_buying_rate": 18317,
+    "e_rate_buying_rate_buffered": 18800,
+    "e_rate_selling_rate": 18427,
+    "e_rate_selling_rate_buffered": 18900,
+    "tt_counter_buying_rate": 18190,
+    "tt_counter_buying_rate_buffered": 18600,
+    "tt_counter_selling_rate": 18470,
+    "tt_counter_selling_rate_buffered": 18900,
+    "bank_notes_buying_rate": 18190,
+    "bank_notes_buying_rate_buffered": 18600,
+    "bank_notes_selling_rate": 18470,
+    "bank_notes_selling_rate_buffered": 18900,
+    "note": "finalized from 2 candidates"
   }
 ]
