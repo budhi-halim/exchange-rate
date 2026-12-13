@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-13",
-  "final": true,
-  "candidates_count": 2,
+  "date": "2026-12-14",
+  "final": false,
+  "candidates_count": 1,
   "selected_source_ts": {
-    "e_rate": "2026-12-12T21:17:00.241311+00:00",
-    "tt_counter": "2026-12-12T21:17:00.241311+00:00",
-    "bank_notes": "2026-12-12T21:17:00.241311+00:00"
+    "e_rate": "2026-12-13T20:37:24.256337+00:00",
+    "tt_counter": "2026-12-13T20:37:24.256337+00:00",
+    "bank_notes": "2026-12-13T20:37:24.256337+00:00"
   },
-  "generated_ts_utc": "2026-12-13T15:35:01.726736+00:00",
+  "generated_ts_utc": "2026-12-13T20:37:24.341329+00:00",
   "e_rate_buying_rate": 18347,
   "e_rate_buying_rate_buffered": 18800,
   "e_rate_selling_rate": 18457,
