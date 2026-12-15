@@ -1,12 +1,12 @@
 [
   {
-    "date": "2026-12-15",
-    "source_ts": "2026-12-14T23:55:26.813612+00:00",
-    "e_rate_buying_rate": 18345,
-    "e_rate_selling_rate": 18455,
-    "tt_counter_buying_rate": 18200,
-    "tt_counter_selling_rate": 18480,
-    "bank_notes_buying_rate": 18190,
-    "bank_notes_selling_rate": 18470
+    "date": "2026-12-16",
+    "source_ts": "2026-12-15T21:14:24.255655+00:00",
+    "e_rate_buying_rate": 18335,
+    "e_rate_selling_rate": 18445,
+    "tt_counter_buying_rate": 18210,
+    "tt_counter_selling_rate": 18490,
+    "bank_notes_buying_rate": 18210,
+    "bank_notes_selling_rate": 18490
   }
 ]

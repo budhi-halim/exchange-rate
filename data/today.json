@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "final": false,
   "candidates_count": 1,
   "selected_source_ts": {
-    "e_rate": "2026-12-14T23:55:26.813612+00:00",
-    "tt_counter": "2026-12-14T23:55:26.813612+00:00",
-    "bank_notes": "2026-12-14T23:55:26.813612+00:00"
+    "e_rate": "2026-12-15T21:14:24.255655+00:00",
+    "tt_counter": "2026-12-15T21:14:24.255655+00:00",
+    "bank_notes": "2026-12-15T21:14:24.255655+00:00"
   },
-  "generated_ts_utc": "2026-12-14T23:55:26.930633+00:00",
-  "e_rate_buying_rate": 18345,
+  "generated_ts_utc": "2026-12-15T21:14:24.313514+00:00",
+  "e_rate_buying_rate": 18335,
   "e_rate_buying_rate_buffered": 18800,
-  "e_rate_selling_rate": 18455,
+  "e_rate_selling_rate": 18445,
   "e_rate_selling_rate_buffered": 18900,
-  "tt_counter_buying_rate": 18200,
+  "tt_counter_buying_rate": 18210,
   "tt_counter_buying_rate_buffered": 18600,
-  "tt_counter_selling_rate": 18480,
+  "tt_counter_selling_rate": 18490,
   "tt_counter_selling_rate_buffered": 18900,
-  "bank_notes_buying_rate": 18190,
+  "bank_notes_buying_rate": 18210,
   "bank_notes_buying_rate_buffered": 18600,
-  "bank_notes_selling_rate": 18470,
+  "bank_notes_selling_rate": 18490,
   "bank_notes_selling_rate_buffered": 18900
 }
