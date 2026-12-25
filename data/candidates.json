@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "date": "2026-12-25",
+    "source_ts": "2026-12-25T08:38:06.532879+00:00",
+    "e_rate_buying_rate": 18360,
+    "e_rate_selling_rate": 18480,
+    "tt_counter_buying_rate": 18210,
+    "tt_counter_selling_rate": 18490,
+    "bank_notes_buying_rate": 18210,
+    "bank_notes_selling_rate": 18490
+  }
+]
